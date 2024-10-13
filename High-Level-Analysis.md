@@ -11,4 +11,6 @@ Players are the primary and only users of the Number game. There are two players
 ## Gameplay Mechanics
 * Receive prompts for turn-based guessing.
 * Input 4-digit guesses about the opponents number.
+* Get immediate feedback on guesses, including correct digits and positions.
+* View a history of previous guesses and feedback to track progress.
 * Implement input validation to maintain game integrity (e.g.,prevent non-numeric or incorrect length inputs).
