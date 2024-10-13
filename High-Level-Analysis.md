@@ -7,7 +7,7 @@ Players are the primary and only users of the Number game. There are two players
 * Start a new game session to begin playing with another player.
 * Input player names at the start for personalized game addressing.
 * Choose and securely input a 4-digit number for the opponent to guess.
-* Restrict the input number to have no repetitive numbers.
+* Restrict the "chosen" input number to have no repetitive numbers.
 ## Gameplay Mechanics
 * Receive prompts for turn-based guessing.
 * Input 4-digit guesses about the opponents number.
