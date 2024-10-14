@@ -1,6 +1,5 @@
-
-![Highhlvl](https://github.com/user-attachments/assets/c75be5e4-e7cd-4199-8a32-ecd86d66cf4e)
 # High-Level Context Diagram
+![Highhlvl](https://github.com/user-attachments/assets/c75be5e4-e7cd-4199-8a32-ecd86d66cf4e)
 # User Personas
 ## Player
 Players are the primary and only users of the Number game. There are two players in a game session. They engage in turn-based gameplay, trying to guess each other's chosen 4-digit numbers. Players interact with the game through a console interface, inputting their guesses and receiving feedback. 
