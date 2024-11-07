@@ -19,7 +19,6 @@ Players are the primary and only users of the Number game. There are two players
 ## Feedback System
 * As a player, I want immediate feedback after each guess showing which digits are correct and in the correct position so I can refine my next guesses.
 * As a player, I want to see a history of all previous guesses to help track progress.
-* As a player, I want the option to hide feedback for the first guess to add a layer of challenge.
 ## Error Handling
 * As a player, I want input validation ensuring that my guesses are numeric, exactly 4 digits long, and contain no repeated digits.
 * As a player, I want clear error messages for invalid inputs so I can quickly correct any mistakes.
